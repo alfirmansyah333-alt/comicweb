@@ -1,0 +1,41 @@
+{
+  "manga_id": "dragonslayer-peerless-regression",
+  "title": "A Dragonslayer’s Peerless Regression",
+  "alternative_title": "Return of the Peerless Dragonslayer",
+  "status": "Ongoing",
+  "author": "Yudo",
+  "artist": "Studio Inus",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Regression"
+  ],
+  "type": "Manhwa",
+  "release_year": 2024,
+  "rating": 4.8,
+  "synopsis": "Umat manusia berada di ambang kehancuran akibat invasi ras naga. Eugene, pembunuh naga terkuat umat manusia, pada akhirnya gugur. Namun, saat dia membuka mata, dia kembali ke masa lalu di mana semuanya belum terlambat. Dengan ingatan dan pengalamannya, dia bersumpah untuk mengubah takdir dunia.",
+  "cover_url": "https://raw.githubusercontent.com/username/MonstaComic-Assets/main/covers/dragonslayer-peerless-regression.jpg",
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "chapter_title": "Akhir dari Sebuah Era",
+      "images": [
+        "https://raw.githubusercontent.com/username/MonstaComic-Assets/main/chapters/dragonslayer/ch-1/001.jpg",
+        "https://raw.githubusercontent.com/username/MonstaComic-Assets/main/chapters/dragonslayer/ch-1/002.jpg",
+        "https://raw.githubusercontent.com/username/MonstaComic-Assets/main/chapters/dragonslayer/ch-1/003.jpg",
+        "https://raw.githubusercontent.com/username/MonstaComic-Assets/main/chapters/dragonslayer/ch-1/004.jpg"
+      ]
+    },
+    {
+      "chapter_number": 2,
+      "chapter_title": "Kebangkitan Sang Pemburu",
+      "images": [
+        "https://raw.githubusercontent.com/username/MonstaComic-Assets/main/chapters/dragonslayer/ch-2/001.jpg",
+        "https://raw.githubusercontent.com/username/MonstaComic-Assets/main/chapters/dragonslayer/ch-2/002.jpg",
+        "https://raw.githubusercontent.com/username/MonstaComic-Assets/main/chapters/dragonslayer/ch-2/003.jpg",
+        "https://raw.githubusercontent.com/username/MonstaComic-Assets/main/chapters/dragonslayer/ch-2/004.jpg"
+      ]
+    }
+  ]
+}
